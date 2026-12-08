@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مريم السحار - السيرة الذاتية</title>
+
+    <style>
+        /* TODO 1: تنسيق الصفحة والخط */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f0f1a;
+            color: #e0e0e0;
+            line-height: 1.6;
+            margin: 0;
+            padding: 30px 15px;
+        }
+
+        /* TODO 6: ظل الحاوية (تبدو كبطاقة عائمة) */
+        .cv-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: #1c1c2e;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* TODO 2: رأس بخلفية متدرّجة */
+        .cv-header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 10px;
+        }
+
+        /* TODO 7: صورة دائرية */
+        .cv-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            border: 3px solid #4caf50;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .cv-name {
+            margin: 15px 0 5px;
+            color: #ffffff;
+        }
+
+        .cv-section {
+            padding: 15px 10px;
+        }
+
+        .cv-section-title {
+            color: #4caf50;
+            border-bottom: 2px solid #4caf50;
+            padding-bottom: 5px;
+        }
+
+        /* TODO 3: المهارات على شكل وسوم */
+        .skills-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .skills-list li {
+            display: inline-block;
+            background: #4caf50;
+            color: #ffffff;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+        }
+
+        /* TODO 4: جدول منسّق */
+        .cv-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .cv-table th,
+        .cv-table td {
+            border: 1px solid #444444;
+            padding: 10px;
+            text-align: right;
+        }
+
+        .cv-table th {
+            background-color: #4caf50;
+            color: #ffffff;
+        }
+
+        .cv-table tbody tr:nth-child(even) {
+            background-color: #26263d;
+        }
+
+        /* TODO 5: تنسيق الروابط */
+        a {
+            color: #4caf50;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #81c784;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="cv-container">
+
+        <div class="cv-header">
+            <img src="https://raw.githubusercontent.com/mn9972473-cloud/my-cy.html/main/my-photo.jpg" alt="صورة مريم السحار" class="cv-photo">
+            <h1 class="cv-name">مريم السحار</h1>
+            <p class="cv-title">مصممة جرافيك وصانعة محتوى | طالبة في جامعة الأقصى</p>
+            <p class="cv-contact">
+                البريد الإلكتروني: <a href="mailto:maraimnabil26@gmail.com">maraimnabil26@gmail.com</a> |
+                الهاتف: <span dir="ltr">+970 595 936 097</span> |
+                <a href="https://github.com/mn9972473-cloud">GitHub</a>
+            </p>
+        </div>
+
+        <div class="cv-section">
+            <h2 class="cv-section-title">نبذة عني</h2>
+            <p>أنا مريم السحار، مصممة جرافيك وصانعة محتوى من غزة - فلسطين. أعمل في مسار التميز وأهتم بتحويل الأفكار إلى هويات بصرية ومحتوى إبداعي. حاليًا أتعلّم تصميم وإدارة مواقع الإنترنت في جامعة الأقصى.</p>
+        </div>
+
+        <div class="cv-section">
+            <h2 class="cv-section-title">المهارات</h2>
+            <ul class="skills-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>التصميم الجرافيكي</li>
+                <li>صناعة المحتوى والكتابة الإبداعية</li>
+                <li>التسويق الرقمي</li>
+                <li>Git &amp; GitHub</li>
+            </ul>
+        </div>
+
+        <div class="cv-section">
+            <h2 class="cv-section-title">المؤهلات الدراسية</h2>
+            <table class="cv-table">
+                <thead>
+                    <tr>
+                        <th>الدرجة العلمية</th>
+                        <th>المؤسسة</th>
+                        <th>السنة</th>
+                        <th>الحالة</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>تصميم وإدارة مواقع الإنترنت</td>
+                        <td>جامعة الأقصى</td>
+                        <td>2023 - حتى الآن</td>
+                        <td>قيد الدراسة</td>
+                    </tr>
+                    <tr>
+                        <td>دبلوم التصميم وصناعة المحتوى</td>
+                        <td>مسار التميز</td>
+                        <td>2022</td>
+                        <td>مكتملة</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="cv-section">
+            <h2 class="cv-section-title">الخبرات</h2>
+            <ul class="projects-list">
+                <li><strong>مصممة جرافيك</strong> - مسار التميز، غزة (2024 - حتى الآن)</li>
+                <li><strong>إدارة مواقع التواصل الاجتماعي</strong> (2023 - 2024)</li>
+                <li><strong>تصميم الشعارات والهويات البصرية</strong> (2022 - 2023)</li>
+            </ul>
+        </div>
+
+        <div class="cv-section">
+            <h2 class="cv-section-title">تواصل معي</h2>
+            <p>
+                <a href="mailto:maraimnabil26@gmail.com">راسلني عبر البريد</a> |
+                <a href="tel:+970595936097">اتصل بي</a> |
+                <a href="https://www.linkedin.com/in/maraim-al-sahhar-b54212428/">LinkedIn</a> |
+                <a href="https://github.com/mn9972473-cloud">GitHub</a>
+            </p>
+        </div>
+
+    </div>
+
+</body>
+</html>
